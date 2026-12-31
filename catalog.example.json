@@ -1,0 +1,109 @@
+{
+  "format": "genshin-admin-catalog",
+  "version": 2,
+  "characters": [
+    {
+      "id": "c1",
+      "name": "胡桃",
+      "type": "長柄武器",
+      "weaponIds": [
+        "w1"
+      ],
+      "four": [
+        "熾烈的炎之魔女"
+      ],
+      "pairPool": [],
+      "main": [
+        [
+          "數值生命值"
+        ],
+        [
+          "數值攻擊力"
+        ],
+        [
+          "生命值百分比",
+          "元素精通"
+        ],
+        [
+          "火元素傷害加成"
+        ],
+        [
+          "暴擊率",
+          "暴擊傷害"
+        ]
+      ],
+      "subs": [
+        "暴擊率",
+        "暴擊傷害",
+        "生命值百分比",
+        "元素精通"
+      ],
+      "days": null,
+      "image": "https://cdn.genshin-api.com/characters/hu-tao/icon.png"
+    },
+    {
+      "id": "c2",
+      "name": "雷電將軍",
+      "type": "長柄武器",
+      "weaponIds": [
+        "w2"
+      ],
+      "four": [
+        "絕緣之旗印"
+      ],
+      "pairPool": [],
+      "main": [
+        [
+          "數值生命值"
+        ],
+        [
+          "數值攻擊力"
+        ],
+        [
+          "元素充能效率",
+          "攻擊力百分比"
+        ],
+        [
+          "雷元素傷害加成",
+          "攻擊力百分比"
+        ],
+        [
+          "暴擊率",
+          "暴擊傷害"
+        ]
+      ],
+      "subs": [
+        "暴擊率",
+        "暴擊傷害",
+        "元素充能效率",
+        "攻擊力百分比"
+      ],
+      "days": null,
+      "image": "https://cdn.genshin-api.com/characters/raiden-shogun/icon.webp"
+    }
+  ],
+  "weapons": [
+    {
+      "id": "w1",
+      "name": "護摩之杖",
+      "type": "長柄武器",
+      "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/02/04/144837601/f8e68c9f14bf3f77af94979689dadcb8_5709084706399762089.png"
+    },
+    {
+      "id": "w2",
+      "name": "薙草之稻光",
+      "type": "長柄武器"
+    }
+  ],
+  "sets": [
+    "熾烈的炎之魔女",
+    "絕緣之旗印"
+  ],
+  "settings": {
+    "small": 30,
+    "large": 60
+  },
+  "setImages": {
+    "熾烈的炎之魔女": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15006_4.png"
+  }
+}
