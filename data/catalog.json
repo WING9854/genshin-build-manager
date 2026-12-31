@@ -38,7 +38,8 @@
         "生命值百分比",
         "元素精通"
       ],
-      "days": null
+      "days": null,
+      "image": "https://cdn.genshin-api.com/characters/hu-tao/icon.png"
     },
     {
       "id": "c2",
@@ -77,14 +78,16 @@
         "元素充能效率",
         "攻擊力百分比"
       ],
-      "days": null
+      "days": null,
+      "image": "https://cdn.genshin-api.com/characters/raiden-shogun/icon.webp"
     }
   ],
   "weapons": [
     {
       "id": "w1",
       "name": "護摩之杖",
-      "type": "長柄武器"
+      "type": "長柄武器",
+      "image": "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/02/04/144837601/f8e68c9f14bf3f77af94979689dadcb8_5709084706399762089.png"
     },
     {
       "id": "w2",
@@ -99,5 +102,8 @@
   "settings": {
     "small": 30,
     "large": 60
+  },
+  "setImages": {
+    "熾烈的炎之魔女": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15006_4.png"
   }
 }
