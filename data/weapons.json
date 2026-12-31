@@ -1,0 +1,896 @@
+[
+  {
+    "id": "y8wey5xkf",
+    "name": "銀晝",
+    "type": "弓",
+    "rarity": "5星"
+  },
+  {
+    "id": "y3b7ffmuz",
+    "name": "霜結的誓金枝",
+    "type": "弓",
+    "rarity": "5星"
+  },
+  {
+    "id": "gkh05z8um",
+    "name": "黎明破曉之史",
+    "type": "弓",
+    "rarity": "5星"
+  },
+  {
+    "id": "31siy8giv",
+    "name": "星鷲赤羽",
+    "type": "弓",
+    "rarity": "5星"
+  },
+  {
+    "id": "5eklbe8r3",
+    "name": "白雨心弦",
+    "type": "弓",
+    "rarity": "5星"
+  },
+  {
+    "id": "acuydi95o",
+    "name": "最初的大魔術",
+    "type": "弓",
+    "rarity": "5星"
+  },
+  {
+    "id": "5d5pjh35p",
+    "name": "獵人之徑",
+    "type": "弓",
+    "rarity": "5星"
+  },
+  {
+    "id": "58gc4gnih",
+    "name": "若水",
+    "type": "弓",
+    "rarity": "5星"
+  },
+  {
+    "id": "povoagq5l",
+    "name": "冬極白星",
+    "type": "弓",
+    "rarity": "5星"
+  },
+  {
+    "id": "7s5ca363p",
+    "name": "飛雷之弦振",
+    "type": "弓",
+    "rarity": "5星"
+  },
+  {
+    "id": "9iy496o7o",
+    "name": "終末嗟嘆之詩",
+    "type": "弓",
+    "rarity": "5星"
+  },
+  {
+    "id": "0woel8a1r",
+    "name": "阿莫斯之弓",
+    "type": "弓",
+    "rarity": "5星"
+  },
+  {
+    "id": "z9t9ov2s6",
+    "name": "天空之翼",
+    "type": "弓",
+    "rarity": "5星"
+  },
+  {
+    "id": "dbut5ic5q",
+    "name": "柔風遊弦",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "qgz62lzui",
+    "name": "霜雪誓約",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "vraco80zd",
+    "name": "懸黎千鈞",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "ppc94feud",
+    "name": "虹蛇的雨弦",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "tmq5v2ije",
+    "name": "冷寂迸音",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "d4srjy6f6",
+    "name": "綴花之翎",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "yx01iaa62",
+    "name": "碎鏈",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "neozt0rvt",
+    "name": "測距規",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "s8r6v5941",
+    "name": "靜謐之曲",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "xnaqffkt1",
+    "name": "烈陽之嗣",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "ofvk1bw7j",
+    "name": "䴉穿之喙",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "rwnfpxwjy",
+    "name": "竭澤",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "wf15ios4y",
+    "name": "王下近侍",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "8fbqf4ip8",
+    "name": "落霞",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "2hnut3bhf",
+    "name": "曚雲之月",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "rffwc43gc",
+    "name": "破魔之弓",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "pl17ar6vb",
+    "name": "幽夜華爾滋",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "cepb1u6te",
+    "name": "風花之頌",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "dblp9jlfe",
+    "name": "暗巷獵手",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "ksiaszdcw",
+    "name": "蒼翠獵弓",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "uvz6uquh7",
+    "name": "黑岩戰弓",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "gctbirwar",
+    "name": "鋼輪弓",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "xak6ja0zk",
+    "name": "試作澹月",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "1euth9dks",
+    "name": "弓藏",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "jfucbahyb",
+    "name": "宗室長弓",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "q48ry8djd",
+    "name": "祭禮弓",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "w1yo4ckil",
+    "name": "絕弦",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "senza9nns",
+    "name": "西風獵弓",
+    "type": "弓",
+    "rarity": "4星"
+  },
+  {
+    "id": "ehmskydv9",
+    "name": "信使",
+    "type": "弓",
+    "rarity": "3星"
+  },
+  {
+    "id": "7cop5o6sk",
+    "name": "彈弓",
+    "type": "弓",
+    "rarity": "3星"
+  },
+  {
+    "id": "b571jci4n",
+    "name": "反曲弓",
+    "type": "弓",
+    "rarity": "3星"
+  },
+  {
+    "id": "waw9677zo",
+    "name": "神射手之誓",
+    "type": "弓",
+    "rarity": "3星"
+  },
+  {
+    "id": "yln6vn7dr",
+    "name": "鴉羽弓",
+    "type": "弓",
+    "rarity": "3星"
+  },
+  {
+    "id": "n8zkyq22b",
+    "name": "歷練的獵弓",
+    "type": "弓",
+    "rarity": "2星"
+  },
+  {
+    "id": "oqxehpl7y",
+    "name": "獵弓",
+    "type": "弓",
+    "rarity": "1星"
+  },
+  {
+    "id": "x83qjw80o",
+    "name": "春潮",
+    "type": "雙手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "9a8es1fw6",
+    "name": "超越之匙",
+    "type": "雙手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "4nfowlp2c",
+    "name": "狼的武功歌",
+    "type": "雙手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "201z25his",
+    "name": "焚曜千陽",
+    "type": "雙手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "0wkq6xyjk",
+    "name": "山王長牙",
+    "type": "雙手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "4iercsoba",
+    "name": "裁斷",
+    "type": "雙手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "kbnu5cf8r",
+    "name": "葦海信標",
+    "type": "雙手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "gaa5ky049",
+    "name": "赤角石潰杵",
+    "type": "雙手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "u92b7gq58",
+    "name": "松籟響起之時",
+    "type": "雙手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "g1zkvkoxh",
+    "name": "無工之劍",
+    "type": "雙手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "gdlt020ai",
+    "name": "狼的末路",
+    "type": "雙手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "3r8y3ov0h",
+    "name": "天空之傲",
+    "type": "雙手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "ymzzc4rvv",
+    "name": "救贖之斬",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "0nbeww4or",
+    "name": "金律鑄影",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "r965vcv2q",
+    "name": "萬能鑰匙",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "ncsn8y95u",
+    "name": "拾慧鑄熔",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "wzx0tjfwa",
+    "name": "碩果鉤",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "48rd9mgdm",
+    "name": "撼地者",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "vpdfhsy30",
+    "name": "便攜動力鋸",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "dna9jvndp",
+    "name": "浪影闊劍",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "bcumm7j9i",
+    "name": "聊聊棒",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "5jslktunc",
+    "name": "飾鐵之花",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "6truboh2e",
+    "name": "瑪海菈的水色",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "wu565c4a6",
+    "name": "森林王器",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "qvx3u8qnx",
+    "name": "惡王丸",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "gs6wxqals",
+    "name": "銜珠海皇",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "4kywo6kou",
+    "name": "桂木斬長正",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "x1imlkmir",
+    "name": "千岩古劍",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "t1b1kas6q",
+    "name": "雪葬的星銀",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "r2pczkx8g",
+    "name": "螭骨劍",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "ax5o7tji1",
+    "name": "黑岩斬刀",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "fdp4895ui",
+    "name": "白影劍",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "mjw1glprr",
+    "name": "試作古華",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "gqo8ow393",
+    "name": "雨裁",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "uwuxwiix1",
+    "name": "宗室大劍",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "v5n3zp47i",
+    "name": "祭禮大劍",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "4y1uabx7u",
+    "name": "鐘劍",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "2c1h4mt3m",
+    "name": "西風大劍",
+    "type": "雙手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "nmdhjmqmy",
+    "name": "飛天大御劍",
+    "type": "雙手劍",
+    "rarity": "3星"
+  },
+  {
+    "id": "1yl8oezlo",
+    "name": "以理服人",
+    "type": "雙手劍",
+    "rarity": "3星"
+  },
+  {
+    "id": "tabe1lfmp",
+    "name": "白鐵大劍",
+    "type": "雙手劍",
+    "rarity": "3星"
+  },
+  {
+    "id": "1r3io8s5y",
+    "name": "沐浴龍血的劍",
+    "type": "雙手劍",
+    "rarity": "3星"
+  },
+  {
+    "id": "rncgenk3x",
+    "name": "鐵影闊劍",
+    "type": "雙手劍",
+    "rarity": "3星"
+  },
+  {
+    "id": "xechgyfwe",
+    "name": "傭兵重劍",
+    "type": "雙手劍",
+    "rarity": "2星"
+  },
+  {
+    "id": "h33mz2nga",
+    "name": "訓練大劍",
+    "type": "雙手劍",
+    "rarity": "1星"
+  },
+  {
+    "id": "6gb5swamk",
+    "name": "蝶變",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "7oba39fqc",
+    "name": "星鋒劍",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "1lypq7bft",
+    "name": "白湖冬羽",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "rzxwx9kvq",
+    "name": "朏魄含光",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "jguozqqo3",
+    "name": "黑蝕",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "bqxc38zxg",
+    "name": "蒼耀",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "8mxe64ef1",
+    "name": "岩峰巡歌",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "4gkf9lrgc",
+    "name": "赦罪",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "vksroxvbs",
+    "name": "有樂御簾切",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "wclq5i69a",
+    "name": "靜水流湧之輝",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "d8xv0wtjy",
+    "name": "裁葉萃光",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "4b72km34n",
+    "name": "聖顯之鑰",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "zfb9kcvxj",
+    "name": "波亂月白經津",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "tmde4ysx4",
+    "name": "霧切之回光",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "jp3pe9bw3",
+    "name": "蒼古自由之誓",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "qz4s4t7ug",
+    "name": "磐岩結綠",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "1lv8f34vr",
+    "name": "斫峰之刃",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "7kyqsg2k6",
+    "name": "天空之刃",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "0nzxhuvb3",
+    "name": "風鷹劍",
+    "type": "單手劍",
+    "rarity": "5星"
+  },
+  {
+    "id": "zwrw81q1f",
+    "name": "銀虹",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "415y5yjp0",
+    "name": "新枝",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "564zh5hcx",
+    "name": "引火之源",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "kg1068bem",
+    "name": "熔獵異端之刃",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "d51u2m2xt",
+    "name": "織月者的曙色",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "rc6o0l6t4",
+    "name": "謐音吹哨",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "le6hxp8e2",
+    "name": "彌堅骨",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "2qzgjgz1o",
+    "name": "息燧之笛",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "ujahsiwcp",
+    "name": "水仙十字之劍",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "ypxgy4c8o",
+    "name": "船塢長劍",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "wjj4pr7vx",
+    "name": "灰河渡手",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "fxyho24yj",
+    "name": "海淵終曲",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "2z9ob0u4u",
+    "name": "狼牙",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "kd7ik8rex",
+    "name": "東花坊時雨",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "53d3onvuv",
+    "name": "西福斯的月光",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "0v9edxr5h",
+    "name": "原木刀",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "aoq1ue81h",
+    "name": "籠釣瓶一心",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "jq6dy7ekd",
+    "name": "辰砂之紡錘",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "dvm0ipq3z",
+    "name": "天目影打刀",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "29tsk7nz8",
+    "name": "暗巷閃光",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "e64cij6p2",
+    "name": "降臨之劍",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "gxbfomjou",
+    "name": "黑劍",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "qf7g9vcoa",
+    "name": "黑岩長劍",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "jhsoa3io7",
+    "name": "鐵蜂劍",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "wv58f1bto",
+    "name": "試作斬岩",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "orj7r1rz3",
+    "name": "匣裡龍吟",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "5xn5l2pmo",
+    "name": "宗室長劍",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "4qpanxtka",
+    "name": "祭禮劍",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "t98tbrmp9",
+    "name": "笛劍",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "l1la8imxq",
+    "name": "西風劍",
+    "type": "單手劍",
+    "rarity": "4星"
+  },
+  {
+    "id": "zk1qu97zr",
+    "name": "飛天御劍",
+    "type": "單手劍",
+    "rarity": "3星"
+  },
+  {
+    "id": "654ros33j",
+    "name": "吃虎魚刀",
+    "type": "單手劍",
+    "rarity": "3星"
+  },
+  {
+    "id": "nvhxukjeb",
+    "name": "旅行劍",
+    "type": "單手劍",
+    "rarity": "3星"
+  },
+  {
+    "id": "9tsxgy62p",
+    "name": "黎明神劍",
+    "type": "單手劍",
+    "rarity": "3星"
+  },
+  {
+    "id": "5oy9hjg9d",
+    "name": "冷刃",
+    "type": "單手劍",
+    "rarity": "3星"
+  },
+  {
+    "id": "z0oxrdeju",
+    "name": "銀劍",
+    "type": "單手劍",
+    "rarity": "2星"
+  },
+  {
+    "id": "oxl99a8db",
+    "name": "無鋒劍",
+    "type": "單手劍",
+    "rarity": "1星"
+  }
+]
