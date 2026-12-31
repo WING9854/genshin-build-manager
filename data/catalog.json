@@ -39,7 +39,9 @@
         "元素精通"
       ],
       "days": null,
-      "image": "https://cdn.genshin-api.com/characters/hu-tao/icon.png"
+      "image": "https://cdn.genshin-api.com/characters/hu-tao/icon.png",
+      "element": "火",
+      "rarity": "5星"
     },
     {
       "id": "c2",
@@ -79,7 +81,9 @@
         "攻擊力百分比"
       ],
       "days": null,
-      "image": "https://cdn.genshin-api.com/characters/raiden-shogun/icon.webp"
+      "image": "https://cdn.genshin-api.com/characters/raiden-shogun/icon.webp",
+      "element": "雷",
+      "rarity": "5星"
     }
   ],
   "weapons": [
