@@ -1,14 +1,368 @@
 [
   {
-    "id": "artifact-6b38922547ea",
-    "name": "熾烈的炎之魔女",
-    "icon": "",
-    "rarity": ""
+    "id": "artifact-r9979k2fa",
+    "name": "遙天奉翠華引",
+    "icon": "Images/Artifacts/5-Star/Empyrean_Sojourn.png",
+    "rarity": "5星"
   },
   {
-    "id": "artifact-952827ea2db0",
+    "id": "artifact-jqaasb3kg",
+    "name": "肇史之遺",
+    "icon": "Images/Artifacts/5-Star/Epochal_Advent.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-yego4ptcy",
+    "name": "爐火融煉之心",
+    "icon": "Images/Artifacts/5-Star/Heart_of_the_Furnace.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-m1pzy1msk",
+    "name": "血紅之證",
+    "icon": "Images/Artifacts/5-Star/Scarlet_Proof.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-tu6rvbqmq",
+    "name": "影中沉凝的幻滅",
+    "icon": "Images/Artifacts/5-Star/Disenchantment_in_Deep_Shadow.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-e6tdsojuo",
+    "name": "天之美賜",
+    "icon": "Images/Artifacts/5-Star/Celestial_Gift.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-34qd6deki",
+    "name": "風起之日",
+    "icon": "Images/Artifacts/5-Star/A_Day_Carved_From_Rising_Winds.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-u3hairo0u",
+    "name": "晨星與月的曉歌",
+    "icon": "Images/Artifacts/5-Star/Aubade_of_Morningstar_and_Moon.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-n6pgdwjhy",
+    "name": "紡月的夜歌",
+    "icon": "Images/Artifacts/5-Star/Silken_Moons_Serenade.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-pr53eth1r",
+    "name": "穹境示現之夜",
+    "icon": "Images/Artifacts/5-Star/Night_of_the_Skys_Unveiling.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-82cxclbsk",
+    "name": "深廊終曲",
+    "icon": "Images/Artifacts/5-Star/Finale_of_the_Deep_Galleries.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-1dowmwrhk",
+    "name": "長夜之誓",
+    "icon": "Images/Artifacts/5-Star/Long_Nights_Oath.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-eb4v1sw4l",
+    "name": "黑曜秘典",
+    "icon": "Images/Artifacts/5-Star/Obsidian_Codex.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-cus9v4v9l",
+    "name": "燼城勇者繪卷",
+    "icon": "Images/Artifacts/5-Star/Scroll_of_the_Hero_of_Cinder_City.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-5aqjg48iu",
+    "name": "未竟的遐思",
+    "icon": "Images/Artifacts/5-Star/Unfinished_Reverie.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-r0q1sgu1g",
+    "name": "諧律異想斷章",
+    "icon": "Images/Artifacts/5-Star/Fragment_of_Harmonic_Whimsy.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-t1e0ut23p",
+    "name": "回聲之林夜話",
+    "icon": "Images/Artifacts/5-Star/Nighttime_Whispers_in_the_Echoing_Woods.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-w6glccjno",
+    "name": "昔時之歌",
+    "icon": "Images/Artifacts/5-Star/Song_of_Days_Past.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-lozhb02wt",
+    "name": "黃金劇團",
+    "icon": "Images/Artifacts/5-Star/Golden_Troupe.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-xwquo32wo",
+    "name": "逐影獵人",
+    "icon": "Images/Artifacts/5-Star/Marechaussee_Hunter.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-zx292bqh2",
+    "name": "花海甘露之光",
+    "icon": "Images/Artifacts/5-Star/Vourukashas_Glow.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-pdxeu7r8y",
+    "name": "水仙之夢",
+    "icon": "Images/Artifacts/5-Star/Nymphs_Dream.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-68susxhhk",
+    "name": "樂園遺落之花",
+    "icon": "Images/Artifacts/5-Star/Flower_of_Paradise_Lost.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-i2121lux4",
+    "name": "沙上樓閣史話",
+    "icon": "Images/Artifacts/5-Star/Desert_Pavilion_Chronicle.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-29ar3l557",
+    "name": "飾金之夢",
+    "icon": "Images/Artifacts/5-Star/Gilded_Dreams.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-v78pnmpfd",
+    "name": "深林的記憶",
+    "icon": "Images/Artifacts/5-Star/Deepwood_Memories.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-5ud3q9zfo",
+    "name": "來歆餘響",
+    "icon": "Images/Artifacts/5-Star/Echoes_of_an_Offering.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-p126mx371",
+    "name": "辰砂往生錄",
+    "icon": "Images/Artifacts/5-Star/Vermillion_Hereafter.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-h9ltrnese",
+    "name": "海染硨磲",
+    "icon": "Images/Artifacts/5-Star/Ocean_Hued_Clam.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-1bpo0d50q",
+    "name": "華館夢醒形骸記",
+    "icon": "Images/Artifacts/5-Star/Husk_of_Opulent_Dreams.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-i84067row",
     "name": "絕緣之旗印",
-    "icon": "",
-    "rarity": ""
+    "icon": "Images/Artifacts/5-Star/Emblem_of_Severed_Fate.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-yvlq4iri7",
+    "name": "追憶之注連",
+    "icon": "Images/Artifacts/5-Star/Shimenawas_Reminiscence.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-u15cdv5iv",
+    "name": "蒼白之火",
+    "icon": "Images/Artifacts/5-Star/Pale_Flame.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-xv9sxakaa",
+    "name": "千岩牢固",
+    "icon": "Images/Artifacts/5-Star/Tenacity_of_the_Millelith.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-6bvmia5mj",
+    "name": "沉淪之心",
+    "icon": "Images/Artifacts/5-Star/Heart_of_Depth.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-qnxrv2eve",
+    "name": "逆飛的流星",
+    "icon": "Images/Artifacts/5-Star/Retracing_Bolide.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-544gkvgi1",
+    "name": "悠古的磐岩",
+    "icon": "Images/Artifacts/5-Star/Archaic_Petra.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-ynqfni1ee",
+    "name": "染血的騎士道",
+    "icon": "Images/Artifacts/5-Star/Bloodstained_Chivalry.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-q01o4v71v",
+    "name": "昔日宗室之儀",
+    "icon": "Images/Artifacts/5-Star/Noblesse_Oblige.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-34bv8nsft",
+    "name": "熾烈的炎之魔女",
+    "icon": "Images/Artifacts/5-Star/Crimson_Witch_of_Flames.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-gfj8zjmo5",
+    "name": "如雷的盛怒",
+    "icon": "Images/Artifacts/5-Star/Thundering_Fury.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-soptpwc6w",
+    "name": "流浪大地的樂團",
+    "icon": "Images/Artifacts/5-Star/Wanderers_Troupe.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-lp995ignc",
+    "name": "翠綠之影",
+    "icon": "Images/Artifacts/5-Star/Viridescent_Venerer.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-272s7wca5",
+    "name": "角鬥士的終幕禮",
+    "icon": "Images/Artifacts/5-Star/Gladiators_Finale.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-vc5nm7qlp",
+    "name": "被憐愛的少女",
+    "icon": "Images/Artifacts/5-Star/Maiden_Beloved.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-ej9q0sp7d",
+    "name": "渡過烈火的賢人",
+    "icon": "Images/Artifacts/5-Star/Lavawalker.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-5kseoxmaf",
+    "name": "平息鳴雷的尊者",
+    "icon": "Images/Artifacts/5-Star/Thundersoother.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-wxbirenic",
+    "name": "冰風迷途的勇士",
+    "icon": "Images/Artifacts/5-Star/Blizzard_Strayer.png",
+    "rarity": "5星"
+  },
+  {
+    "id": "artifact-n9t1l8elj",
+    "name": "學士",
+    "icon": "Images/Artifacts/4-Star/Scholar.png",
+    "rarity": "4星"
+  },
+  {
+    "id": "artifact-2ovzw2c9j",
+    "name": "流放者",
+    "icon": "Images/Artifacts/4-Star/The_Exile.png",
+    "rarity": "4星"
+  },
+  {
+    "id": "artifact-3ry5t92uy",
+    "name": "賭徒",
+    "icon": "Images/Artifacts/4-Star/Gambler.png",
+    "rarity": "4星"
+  },
+  {
+    "id": "artifact-vhgsvqzy0",
+    "name": "教官",
+    "icon": "Images/Artifacts/4-Star/Instructor.png",
+    "rarity": "4星"
+  },
+  {
+    "id": "artifact-6gksovty3",
+    "name": "武人",
+    "icon": "Images/Artifacts/4-Star/Martial_Artist.png",
+    "rarity": "4星"
+  },
+  {
+    "id": "artifact-p9id1ke58",
+    "name": "戰狂",
+    "icon": "Images/Artifacts/4-Star/Berserker.png",
+    "rarity": "4星"
+  },
+  {
+    "id": "artifact-3atgvsawz",
+    "name": "奇蹟",
+    "icon": "Images/Artifacts/4-Star/Tiny_Miracle.png",
+    "rarity": "4星"
+  },
+  {
+    "id": "artifact-rqq9rga8r",
+    "name": "守護之心",
+    "icon": "Images/Artifacts/4-Star/Defenders_Will.png",
+    "rarity": "4星"
+  },
+  {
+    "id": "artifact-p068wyc9w",
+    "name": "勇士之心",
+    "icon": "Images/Artifacts/4-Star/Brave_Heart.png",
+    "rarity": "4星"
+  },
+  {
+    "id": "artifact-wygtdntdn",
+    "name": "行者之心",
+    "icon": "Images/Artifacts/4-Star/Resolution_of_Sojourner.png",
+    "rarity": "4星"
+  },
+  {
+    "id": "artifact-orvh6thfs",
+    "name": "冒險家",
+    "icon": "Images/Artifacts/3-Star/Adventurer.png",
+    "rarity": "3星"
+  },
+  {
+    "id": "artifact-hz8ter94b",
+    "name": "幸運兒",
+    "icon": "Images/Artifacts/3-Star/Lucky Dog.png",
+    "rarity": "3星"
+  },
+  {
+    "id": "artifact-7uksaxepo",
+    "name": "遊醫",
+    "icon": "Images/Artifacts/3-Star/Traveling_Doctor.png",
+    "rarity": "3星"
   }
 ]
