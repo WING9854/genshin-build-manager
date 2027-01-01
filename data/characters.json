@@ -2,6 +2,8 @@
   {
     "id": "lvzjcvih8",
     "name": "安娜絲塔夏",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "冰",
     "rarity": "5星",
@@ -31,6 +33,8 @@
   {
     "id": "thy14noyr",
     "name": "達妮卡",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "雷",
     "rarity": "5星",
@@ -60,6 +64,8 @@
   {
     "id": "ymd3lg4ys",
     "name": "米提亞",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "雷",
     "rarity": "5星",
@@ -89,6 +95,8 @@
   {
     "id": "63kpyh48w",
     "name": "瓦列里",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "雷",
     "rarity": "4星",
@@ -118,6 +126,8 @@
   {
     "id": "bgnlk8hx4",
     "name": "沃雅妮莎",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "水",
     "rarity": "5星",
@@ -147,6 +157,8 @@
   {
     "id": "8c0ak6sr3",
     "name": "薇斯納",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "風",
     "rarity": "5星",
@@ -176,6 +188,8 @@
   {
     "id": "0ixo9ah3e",
     "name": "奧黛塔",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "冰",
     "rarity": "5星",
@@ -205,6 +219,8 @@
   {
     "id": "ue0g3zx5n",
     "name": "阿羅夏",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "雷",
     "rarity": "4星",
@@ -234,6 +250,8 @@
   {
     "id": "9vw1igpyt",
     "name": "旅行者（冰）",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "冰",
     "rarity": "5星",
@@ -263,6 +281,8 @@
   {
     "id": "ciuzmapj8",
     "name": "桑多涅",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "冰",
     "rarity": "5星",
@@ -292,6 +312,8 @@
   {
     "id": "yn90pozni",
     "name": "洛恩",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "冰",
     "rarity": "5星",
@@ -321,6 +343,8 @@
   {
     "id": "v5gzc3twk",
     "name": "尼可",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "火",
     "rarity": "5星",
@@ -350,6 +374,8 @@
   {
     "id": "bcmmxny5u",
     "name": "布倫妮",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "風",
     "rarity": "4星",
@@ -379,6 +405,8 @@
   {
     "id": "39xeumoeg",
     "name": "莉奈婭",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "岩",
     "rarity": "5星",
@@ -408,6 +436,8 @@
   {
     "id": "yc1kotl0s",
     "name": "法爾伽",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "風",
     "rarity": "5星",
@@ -437,6 +467,8 @@
   {
     "id": "10lj2y3zt",
     "name": "茲白",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "岩",
     "rarity": "5星",
@@ -466,6 +498,8 @@
   {
     "id": "s4q3zmeuz",
     "name": "葉洛亞",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "岩",
     "rarity": "4星",
@@ -495,6 +529,8 @@
   {
     "id": "1ayeajcei",
     "name": "哥倫比婭",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "水",
     "rarity": "5星",
@@ -524,6 +560,8 @@
   {
     "id": "dflduxtl0",
     "name": "杜林",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "火",
     "rarity": "5星",
@@ -553,6 +591,8 @@
   {
     "id": "z1nqqbbhx",
     "name": "雅柯達",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "風",
     "rarity": "4星",
@@ -582,6 +622,8 @@
   {
     "id": "nd69k46ks",
     "name": "奈芙爾",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "草",
     "rarity": "5星",
@@ -611,6 +653,8 @@
   {
     "id": "9qhmn07l6",
     "name": "菲林斯",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "雷",
     "rarity": "5星",
@@ -640,6 +684,8 @@
   {
     "id": "agxmyid9a",
     "name": "菈烏瑪",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "草",
     "rarity": "5星",
@@ -669,6 +715,8 @@
   {
     "id": "iuax73fsr",
     "name": "愛諾",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "水",
     "rarity": "4星",
@@ -698,6 +746,8 @@
   {
     "id": "hkpflhn4b",
     "name": "伊涅芙",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "雷",
     "rarity": "5星",
@@ -727,6 +777,8 @@
   {
     "id": "oi1gsolqi",
     "name": "絲柯克",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "冰",
     "rarity": "5星",
@@ -756,6 +808,8 @@
   {
     "id": "0zl40ck6q",
     "name": "塔利雅",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "水",
     "rarity": "4星",
@@ -785,6 +839,8 @@
   {
     "id": "x947ck6ya",
     "name": "愛可菲",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "冰",
     "rarity": "5星",
@@ -814,6 +870,8 @@
   {
     "id": "yj0ik79rj",
     "name": "伊法",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "風",
     "rarity": "4星",
@@ -843,6 +901,8 @@
   {
     "id": "9wi6gda8e",
     "name": "瓦雷莎",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "雷",
     "rarity": "5星",
@@ -872,6 +932,8 @@
   {
     "id": "b2t1y3en2",
     "name": "伊安珊",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "雷",
     "rarity": "4星",
@@ -901,6 +963,8 @@
   {
     "id": "1rzaqse1f",
     "name": "夢見月瑞希",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "風",
     "rarity": "5星",
@@ -930,6 +994,8 @@
   {
     "id": "jgnx1x2bq",
     "name": "藍硯",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "風",
     "rarity": "4星",
@@ -959,6 +1025,8 @@
   {
     "id": "letvir1xf",
     "name": "瑪薇卡",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "火",
     "rarity": "5星",
@@ -988,6 +1056,8 @@
   {
     "id": "sp5cu1s5n",
     "name": "茜特菈莉",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "冰",
     "rarity": "5星",
@@ -1017,6 +1087,8 @@
   {
     "id": "206sp7xoj",
     "name": "恰斯卡",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "風",
     "rarity": "5星",
@@ -1046,6 +1118,8 @@
   {
     "id": "qc652no8y",
     "name": "歐洛倫",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "雷",
     "rarity": "4星",
@@ -1075,6 +1149,8 @@
   {
     "id": "vr0bn3fez",
     "name": "希諾寧",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "岩",
     "rarity": "5星",
@@ -1104,6 +1180,8 @@
   {
     "id": "z2gtvfa3b",
     "name": "基尼奇",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "草",
     "rarity": "5星",
@@ -1133,6 +1211,8 @@
   {
     "id": "wdplemxtj",
     "name": "瑪拉妮",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "水",
     "rarity": "5星",
@@ -1162,6 +1242,8 @@
   {
     "id": "p38e0u2z8",
     "name": "卡齊娜",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "岩",
     "rarity": "4星",
@@ -1191,6 +1273,8 @@
   {
     "id": "at97hjeft",
     "name": "旅行者（火）",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "火",
     "rarity": "5星",
@@ -1220,6 +1304,8 @@
   {
     "id": "m10jrthvg",
     "name": "艾梅莉埃",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "草",
     "rarity": "5星",
@@ -1249,6 +1335,8 @@
   {
     "id": "x23a41g88",
     "name": "希格雯",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "水",
     "rarity": "5星",
@@ -1278,6 +1366,8 @@
   {
     "id": "uib2je1uy",
     "name": "克洛琳德",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "雷",
     "rarity": "5星",
@@ -1307,6 +1397,8 @@
   {
     "id": "ohofq53gp",
     "name": "賽索斯",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "雷",
     "rarity": "4星",
@@ -1336,6 +1428,8 @@
   {
     "id": "wktz752bp",
     "name": "阿蕾奇諾",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "火",
     "rarity": "5星",
@@ -1365,6 +1459,8 @@
   {
     "id": "6r5ktlk88",
     "name": "千織",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "岩",
     "rarity": "5星",
@@ -1394,6 +1490,8 @@
   {
     "id": "kjkrmlryh",
     "name": "閒雲",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "風",
     "rarity": "5星",
@@ -1423,6 +1521,8 @@
   {
     "id": "dtu6dqq0h",
     "name": "嘉明",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "火",
     "rarity": "4星",
@@ -1452,6 +1552,8 @@
   {
     "id": "wb297ykx3",
     "name": "夏沃蕾",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "火",
     "rarity": "4星",
@@ -1481,6 +1583,8 @@
   {
     "id": "y9ahebpfc",
     "name": "娜維婭",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "岩",
     "rarity": "5星",
@@ -1510,6 +1614,8 @@
   {
     "id": "l6kvdkeuh",
     "name": "芙寧娜",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "水",
     "rarity": "5星",
@@ -1539,6 +1645,8 @@
   {
     "id": "pn8q4yz3q",
     "name": "夏洛蒂",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "冰",
     "rarity": "4星",
@@ -1568,6 +1676,8 @@
   {
     "id": "nvsoagou0",
     "name": "萊歐斯利",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "冰",
     "rarity": "5星",
@@ -1597,6 +1707,8 @@
   {
     "id": "eki1qshz6",
     "name": "那維萊特",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "水",
     "rarity": "5星",
@@ -1626,6 +1738,8 @@
   {
     "id": "fz3411mhk",
     "name": "菲米尼",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "冰",
     "rarity": "4星",
@@ -1655,6 +1769,8 @@
   {
     "id": "47h9bx8lb",
     "name": "林尼",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "火",
     "rarity": "5星",
@@ -1684,6 +1800,8 @@
   {
     "id": "msjcdbnnm",
     "name": "琳妮特",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "風",
     "rarity": "4星",
@@ -1713,6 +1831,8 @@
   {
     "id": "vhnbd2dce",
     "name": "旅行者（水）",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "水",
     "rarity": "5星",
@@ -1742,6 +1862,8 @@
   {
     "id": "jww8zt3mw",
     "name": "綺良良",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "草",
     "rarity": "4星",
@@ -1771,6 +1893,8 @@
   {
     "id": "orp37y19x",
     "name": "白朮",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "草",
     "rarity": "5星",
@@ -1800,6 +1924,8 @@
   {
     "id": "whm1lo9ss",
     "name": "卡維",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "草",
     "rarity": "4星",
@@ -1829,6 +1955,8 @@
   {
     "id": "m8h8jte6a",
     "name": "米卡",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "冰",
     "rarity": "4星",
@@ -1858,6 +1986,8 @@
   {
     "id": "ro5fv32bc",
     "name": "迪希雅",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "火",
     "rarity": "5星",
@@ -1887,6 +2017,8 @@
   {
     "id": "5q0rcjl04",
     "name": "艾爾海森",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "草",
     "rarity": "5星",
@@ -1916,6 +2048,8 @@
   {
     "id": "lbjitlprs",
     "name": "瑤瑤",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "草",
     "rarity": "4星",
@@ -1945,6 +2079,8 @@
   {
     "id": "rcf98s6un",
     "name": "流浪者",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "風",
     "rarity": "5星",
@@ -1974,6 +2110,8 @@
   {
     "id": "1p07ll4z5",
     "name": "琺露珊",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "風",
     "rarity": "4星",
@@ -2003,6 +2141,8 @@
   {
     "id": "jn8tjz5qs",
     "name": "萊依拉",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "冰",
     "rarity": "4星",
@@ -2032,6 +2172,8 @@
   {
     "id": "iso84blkv",
     "name": "納西妲",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "草",
     "rarity": "5星",
@@ -2061,6 +2203,8 @@
   {
     "id": "9xlo9qvvq",
     "name": "妮露",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "水",
     "rarity": "5星",
@@ -2090,6 +2234,8 @@
   {
     "id": "j7t875g11",
     "name": "賽諾",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "雷",
     "rarity": "5星",
@@ -2119,6 +2265,8 @@
   {
     "id": "eiqnhkpmk",
     "name": "坎蒂絲",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "水",
     "rarity": "4星",
@@ -2148,6 +2296,8 @@
   {
     "id": "b6l6l6d1q",
     "name": "多莉",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "雷",
     "rarity": "4星",
@@ -2177,6 +2327,8 @@
   {
     "id": "6m1pwn1pm",
     "name": "提納里",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "草",
     "rarity": "5星",
@@ -2206,6 +2358,8 @@
   {
     "id": "w0guwz71m",
     "name": "柯萊",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "草",
     "rarity": "4星",
@@ -2235,6 +2389,8 @@
   {
     "id": "lgmoi9ah4",
     "name": "旅行者（草）",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "草",
     "rarity": "5星",
@@ -2264,6 +2420,8 @@
   {
     "id": "bn5lxx2t7",
     "name": "鹿野院平藏",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "風",
     "rarity": "4星",
@@ -2293,6 +2451,8 @@
   {
     "id": "pu5113yfg",
     "name": "久岐忍",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "雷",
     "rarity": "4星",
@@ -2322,6 +2482,8 @@
   {
     "id": "bdz0lpj1f",
     "name": "夜蘭",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "水",
     "rarity": "5星",
@@ -2351,6 +2513,8 @@
   {
     "id": "42m60eck9",
     "name": "神里綾人",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "水",
     "rarity": "5星",
@@ -2380,6 +2544,8 @@
   {
     "id": "mk0570cgn",
     "name": "八重神子",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "雷",
     "rarity": "5星",
@@ -2409,6 +2575,8 @@
   {
     "id": "n4k601fa7",
     "name": "申鶴",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "冰",
     "rarity": "5星",
@@ -2438,6 +2606,8 @@
   {
     "id": "xz5ytie8h",
     "name": "雲堇",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "岩",
     "rarity": "4星",
@@ -2467,6 +2637,8 @@
   {
     "id": "4c3sywqir",
     "name": "荒瀧一斗",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "岩",
     "rarity": "5星",
@@ -2496,6 +2668,8 @@
   {
     "id": "0idj598y1",
     "name": "五郎",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "岩",
     "rarity": "4星",
@@ -2525,6 +2699,8 @@
   {
     "id": "8dljf9xuj",
     "name": "托馬",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "火",
     "rarity": "4星",
@@ -2554,6 +2730,8 @@
   {
     "id": "giohb99bp",
     "name": "珊瑚宮心海",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "水",
     "rarity": "5星",
@@ -2583,6 +2761,8 @@
   {
     "id": "4f7ppprq1",
     "name": "雷電將軍",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "雷",
     "rarity": "5星",
@@ -2612,6 +2792,8 @@
   {
     "id": "37xpxkwkj",
     "name": "九條裟羅",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "雷",
     "rarity": "4星",
@@ -2641,6 +2823,8 @@
   {
     "id": "ctbx7wah9",
     "name": "亞蘿伊",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "冰",
     "rarity": "5星",
@@ -2670,6 +2854,8 @@
   {
     "id": "uldzcrd5d",
     "name": "宵宮",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "火",
     "rarity": "5星",
@@ -2699,6 +2885,8 @@
   {
     "id": "onei1ynjt",
     "name": "早柚",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "風",
     "rarity": "4星",
@@ -2728,6 +2916,8 @@
   {
     "id": "8b62knjio",
     "name": "神里綾華",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "冰",
     "rarity": "5星",
@@ -2757,6 +2947,8 @@
   {
     "id": "tg1pze966",
     "name": "旅行者（雷）",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "雷",
     "rarity": "5星",
@@ -2786,6 +2978,8 @@
   {
     "id": "l98os8yd8",
     "name": "楓原萬葉",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "風",
     "rarity": "5星",
@@ -2815,6 +3009,8 @@
   {
     "id": "1sxlswz4r",
     "name": "優菈",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "冰",
     "rarity": "5星",
@@ -2844,6 +3040,8 @@
   {
     "id": "slwdspsvy",
     "name": "煙緋",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "火",
     "rarity": "4星",
@@ -2873,6 +3071,8 @@
   {
     "id": "mmezzm6v9",
     "name": "蘿莎莉亞",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "冰",
     "rarity": "4星",
@@ -2902,6 +3102,8 @@
   {
     "id": "9ik872xi0",
     "name": "胡桃",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "火",
     "rarity": "5星",
@@ -2931,6 +3133,8 @@
   {
     "id": "idhkfvmyv",
     "name": "魈",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "風",
     "rarity": "5星",
@@ -2960,6 +3164,8 @@
   {
     "id": "4gllkuf3p",
     "name": "甘雨",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "冰",
     "rarity": "5星",
@@ -2989,6 +3195,8 @@
   {
     "id": "kuod8qbju",
     "name": "阿貝多",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "岩",
     "rarity": "5星",
@@ -3018,6 +3226,8 @@
   {
     "id": "2sfmvs9o2",
     "name": "鍾離",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "岩",
     "rarity": "5星",
@@ -3047,6 +3257,8 @@
   {
     "id": "9pnx5zp9w",
     "name": "辛焱",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "火",
     "rarity": "4星",
@@ -3076,6 +3288,8 @@
   {
     "id": "u1kz5phzx",
     "name": "達達利亞",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "水",
     "rarity": "5星",
@@ -3105,6 +3319,8 @@
   {
     "id": "s9qjt7uk9",
     "name": "迪奧娜",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "冰",
     "rarity": "4星",
@@ -3134,6 +3350,8 @@
   {
     "id": "9szgmkryl",
     "name": "可莉",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "火",
     "rarity": "5星",
@@ -3163,6 +3381,8 @@
   {
     "id": "av4d9xnz2",
     "name": "溫迪",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "風",
     "rarity": "5星",
@@ -3192,6 +3412,8 @@
   {
     "id": "pnsskx4t4",
     "name": "刻晴",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "雷",
     "rarity": "5星",
@@ -3221,6 +3443,8 @@
   {
     "id": "lp7ejl2ky",
     "name": "莫娜",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "水",
     "rarity": "5星",
@@ -3250,6 +3474,8 @@
   {
     "id": "w6pab6jk5",
     "name": "七七",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "冰",
     "rarity": "5星",
@@ -3279,6 +3505,8 @@
   {
     "id": "6kadyltc6",
     "name": "迪盧克",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "火",
     "rarity": "5星",
@@ -3308,6 +3536,8 @@
   {
     "id": "im6mk18lh",
     "name": "琴",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "風",
     "rarity": "5星",
@@ -3337,6 +3567,8 @@
   {
     "id": "7g5qsufov",
     "name": "旅行者（岩）",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "岩",
     "rarity": "5星",
@@ -3366,6 +3598,8 @@
   {
     "id": "dtob5h8c9",
     "name": "旅行者（風）",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "風",
     "rarity": "5星",
@@ -3395,6 +3629,8 @@
   {
     "id": "wu1bdb1xv",
     "name": "砂糖",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "風",
     "rarity": "4星",
@@ -3424,6 +3660,8 @@
   {
     "id": "izytrvx8h",
     "name": "重雲",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "冰",
     "rarity": "4星",
@@ -3453,6 +3691,8 @@
   {
     "id": "jdibzhgkr",
     "name": "諾艾爾",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "岩",
     "rarity": "4星",
@@ -3482,6 +3722,8 @@
   {
     "id": "c9xqws379",
     "name": "班尼特",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "火",
     "rarity": "4星",
@@ -3511,6 +3753,8 @@
   {
     "id": "g3k9aot2v",
     "name": "菲謝爾",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "雷",
     "rarity": "4星",
@@ -3540,6 +3784,8 @@
   {
     "id": "sxn7998wx",
     "name": "凝光",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "岩",
     "rarity": "4星",
@@ -3569,6 +3815,8 @@
   {
     "id": "5vyloyzw1",
     "name": "行秋",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "水",
     "rarity": "4星",
@@ -3598,6 +3846,8 @@
   {
     "id": "kb3zbdsjt",
     "name": "北斗",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "雷",
     "rarity": "4星",
@@ -3627,6 +3877,8 @@
   {
     "id": "zxcmchcer",
     "name": "香菱",
+    "icon": "",
+    "avatar": "",
     "type": "長柄武器",
     "element": "火",
     "rarity": "4星",
@@ -3656,6 +3908,8 @@
   {
     "id": "xnhdyiop7",
     "name": "雷澤",
+    "icon": "",
+    "avatar": "",
     "type": "雙手劍",
     "element": "雷",
     "rarity": "4星",
@@ -3685,6 +3939,8 @@
   {
     "id": "ohxnlk8rb",
     "name": "芭芭拉",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "水",
     "rarity": "4星",
@@ -3714,6 +3970,8 @@
   {
     "id": "u26a9g023",
     "name": "麗莎",
+    "icon": "",
+    "avatar": "",
     "type": "法器",
     "element": "雷",
     "rarity": "4星",
@@ -3743,6 +4001,8 @@
   {
     "id": "q7gi70by0",
     "name": "凱亞",
+    "icon": "",
+    "avatar": "",
     "type": "單手劍",
     "element": "冰",
     "rarity": "4星",
@@ -3772,6 +4032,8 @@
   {
     "id": "h1fup36zd",
     "name": "安柏",
+    "icon": "",
+    "avatar": "",
     "type": "弓",
     "element": "火",
     "rarity": "4星",

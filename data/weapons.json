@@ -3,1543 +3,1792 @@
     "id": "pndz22t13",
     "name": "秘星典諭",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Starsealed_Edict.png"
   },
   {
     "id": "px32c9ffn",
     "name": "漩流頌歌",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Hymn_of_the_Maelstrom.png"
   },
   {
     "id": "srv52z9ix",
     "name": "塵光七諭",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Angelos_Heptades.png"
   },
   {
     "id": "3cmqxm88k",
     "name": "帷間夜曲",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Nocturnes_Curtain_Call.png"
   },
   {
     "id": "pfal0kxwd",
     "name": "真語秘匣",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Reliquary_of_Truth.png"
   },
   {
     "id": "s3816wpg3",
     "name": "紡夜天鏡",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Nightweavers_Looking_Glass.png"
   },
   {
     "id": "9bwn1ishv",
     "name": "溢彩心念",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Vivid_Notions.png"
   },
   {
     "id": "3dvgipc2q",
     "name": "寢正月初晴",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Sunny_Morning_Sleep_In.png"
   },
   {
     "id": "7ejwycje2",
     "name": "祭星者之望",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Starcallers_Watch.png"
   },
   {
     "id": "jyysmiu31",
     "name": "衝浪時光",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Surfs_Up.png"
   },
   {
     "id": "dkvhzzxs8",
     "name": "鶴鳴餘音",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Cranes_Echoing_Call.png"
   },
   {
     "id": "5nevkevw3",
     "name": "萬世流湧大典",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Tome_of_the_Eternal_Flow.png"
   },
   {
     "id": "tqjdm3tx1",
     "name": "金流監督",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Cashflow_Supervision.png"
   },
   {
     "id": "eicegdfnr",
     "name": "碧落之瓏",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Jadefalls_Splendor.png"
   },
   {
     "id": "x0gvjr5wv",
     "name": "圖萊杜拉的回憶",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Tulaytullahs_Remembrance.png"
   },
   {
     "id": "4amwutghb",
     "name": "千夜浮夢",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/A_Thousand_Floating_Dreams.png"
   },
   {
     "id": "hunetp1v9",
     "name": "神樂之真意",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Kaguras_Verity.png"
   },
   {
     "id": "y4zzcojwp",
     "name": "不滅月華",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Everlasting_Moonglow.png"
   },
   {
     "id": "sqw30ec9b",
     "name": "塵世之鎖",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Memory_of_Dust.png"
   },
   {
     "id": "puupz2gs2",
     "name": "四風原典",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Lost_Prayer_to_the_Sacred_Winds.png"
   },
   {
     "id": "zocf5diyc",
     "name": "天空之卷",
     "type": "法器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Catalysts/5-Star/Skyward_Atlas.png"
   },
   {
     "id": "ankv2xjpj",
     "name": "凝雪沉心",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Winters_Heavy_Heart.png"
   },
   {
     "id": "xc9rc8iyv",
     "name": "寸心餘響",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Echoes_of_the_Heart.png"
   },
   {
     "id": "o3wfmlbf2",
     "name": "群王局戲",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Clash_of_Kings.png"
   },
   {
     "id": "d73fl35m4",
     "name": "霜辰",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Dawning_Frost.png"
   },
   {
     "id": "h57dxv37c",
     "name": "烏髓孑燈",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Blackmarrow_Lantern.png"
   },
   {
     "id": "11dr2o6qc",
     "name": "天光的紡琴",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Etherlight_Spindlelute.png"
   },
   {
     "id": "02n9s79j5",
     "name": "乘浪的迴旋",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Waveriding_Whirl.png"
   },
   {
     "id": "mo3w7croe",
     "name": "蒼紋角杯",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Ash_Graven_Drinking_Horn.png"
   },
   {
     "id": "eny5fj7up",
     "name": "木棉之環",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Ring_of_Yaxche.png"
   },
   {
     "id": "0hxte2pl5",
     "name": "無垠蔚藍之歌",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Ballad_of_the_Boundless_Blue.png"
   },
   {
     "id": "ja5ifra59",
     "name": "純水流華",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Flowing_Purity.png"
   },
   {
     "id": "q58p20b1z",
     "name": "遺祀玉瓏",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Sacrificial_Jade.png"
   },
   {
     "id": "yhe43tz4t",
     "name": "流浪的晚星",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Wandering_Evenstar.png"
   },
   {
     "id": "dic19fffy",
     "name": "盈滿之實",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Fruit_of_Fulfillment.png"
   },
   {
     "id": "zuk2xgjar",
     "name": "證誓之明瞳",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Oathsworn_Eye.png"
   },
   {
     "id": "ew33kjuwu",
     "name": "白辰之環",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Hakushin_Ring.png"
   },
   {
     "id": "s9q8hh1k3",
     "name": "嘟嘟可故事集",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Dodoco_Tales.png"
   },
   {
     "id": "34303hzn1",
     "name": "暗巷的酒與詩",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Wine_and_Song.png"
   },
   {
     "id": "42y47k79g",
     "name": "忍冬之果",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Frostbearer.png"
   },
   {
     "id": "4k6jzat7y",
     "name": "昭心",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Eye_of_Perception.png"
   },
   {
     "id": "bzty5nfmb",
     "name": "黑岩緋玉",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Blackcliff_Agate.png"
   },
   {
     "id": "63az5n538",
     "name": "萬國諸海圖譜",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Mappa_Mare.png"
   },
   {
     "id": "o5g1uerek",
     "name": "試作金珀",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Prototype_Amber.png"
   },
   {
     "id": "tzllbz2uj",
     "name": "匣裡日月",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Solar_Pearl.png"
   },
   {
     "id": "vxhodz393",
     "name": "宗室秘法錄",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Royal_Grimoire.png"
   },
   {
     "id": "lnz16ypd9",
     "name": "祭禮殘章",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Sacrificial_Fragments.png"
   },
   {
     "id": "llhxcvktg",
     "name": "流浪樂章",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/The_Widsith.png"
   },
   {
     "id": "0ylz6oy74",
     "name": "西風秘典",
     "type": "法器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Catalysts/4-Star/Favonius_Codex.png"
   },
   {
     "id": "637ih3rw9",
     "name": "甲級寶玨",
     "type": "法器",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Catalysts/3-Star/Twin_Nephrite.png"
   },
   {
     "id": "f65ddli28",
     "name": "翡玉法球",
     "type": "法器",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Catalysts/3-Star/Emerald_Orb.png"
   },
   {
     "id": "kh88rjqhh",
     "name": "異世界行記",
     "type": "法器",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Catalysts/3-Star/Otherworldly_Story.png"
   },
   {
     "id": "05aycvta2",
     "name": "討龍英傑譚",
     "type": "法器",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Catalysts/3-Star/Thrilling_Tales_of_Dragon_Slayers.png"
   },
   {
     "id": "qsp79sxq7",
     "name": "魔導緒論",
     "type": "法器",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Catalysts/3-Star/Magic_Guide.png"
   },
   {
     "id": "9280cnzus",
     "name": "口袋魔導書",
     "type": "法器",
-    "rarity": "2星"
+    "rarity": "2星",
+    "icon": "Images/Weapons/Catalysts/Pocket_Grimoire.png"
   },
   {
     "id": "vy6h69xcv",
     "name": "學徒筆記",
     "type": "法器",
-    "rarity": "1星"
+    "rarity": "1星",
+    "icon": "Images/Weapons/Catalysts/Apprentices_Notes.png"
   },
   {
     "id": "sx9zakxei",
     "name": "災悔",
     "type": "長柄武器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Polearms/5-Star/Disaster_and_Remorse.png"
   },
   {
     "id": "agffk7aho",
     "name": "血染荒城",
     "type": "長柄武器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Polearms/5-Star/Bloodsoaked_Ruins.png"
   },
   {
     "id": "41lbzphjz",
     "name": "支離輪光",
     "type": "長柄武器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Polearms/5-Star/Fractured_Halo.png"
   },
   {
     "id": "bse01en7g",
     "name": "香韻奏者",
     "type": "長柄武器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Polearms/5-Star/Symphonist_of_Scents.png"
   },
   {
     "id": "dvd0ga0xp",
     "name": "柔燈輓歌",
     "type": "長柄武器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Polearms/5-Star/Lumidouce_Elegy.png"
   },
   {
     "id": "o6b9snzz6",
     "name": "赤月之形",
     "type": "長柄武器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Polearms/5-Star/Crimson_Moons_Semblance.png"
   },
   {
     "id": "6pf5gum2a",
     "name": "赤沙之杖",
     "type": "長柄武器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Polearms/5-Star/Staff_of_the_Scarlet_Sands.png"
   },
   {
     "id": "dz8zl75nr",
     "name": "息災",
     "type": "長柄武器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Polearms/5-Star/Calamity_Queller.png"
   },
   {
     "id": "1bm36lbe9",
     "name": "薙草之稻光",
     "type": "長柄武器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Polearms/5-Star/Engulfing_Lightning.png"
   },
   {
     "id": "xmyjjuesk",
     "name": "護摩之杖",
     "type": "長柄武器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Polearms/5-Star/Staff_of_Homa.png"
   },
   {
     "id": "vf4y828b0",
     "name": "貫虹之槊",
     "type": "長柄武器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Polearms/5-Star/Vortex_Vanquisher.png"
   },
   {
     "id": "pba8zy5fv",
     "name": "天空之脊",
     "type": "長柄武器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Polearms/5-Star/Skyward_Spine.png"
   },
   {
     "id": "tzv32e71l",
     "name": "和璞鳶",
     "type": "長柄武器",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Polearms/5-Star/Primordial_Jade_Winged_Spear.png"
   },
   {
     "id": "y6ip8ut4o",
     "name": "戍望謠歌",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Song_of_the_Vigil.png"
   },
   {
     "id": "37px8egg0",
     "name": "寒息",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Frostbreath.png"
   },
   {
     "id": "xv3088zbs",
     "name": "聖祭者的輝杖",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Sacrificers_Staff.png"
   },
   {
     "id": "ims2ex2u8",
     "name": "掘金之鍬",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Prospectors_Shovel.png"
   },
   {
     "id": "ipssdkfkq",
     "name": "且住亭御咄",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Tamayuratei_no_Ohanashi.png"
   },
   {
     "id": "9olof8l2w",
     "name": "鎮山之釘",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Mountain_Bracing_Bolt.png"
   },
   {
     "id": "j6tpjjeat",
     "name": "虹的行跡",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Footprint_of_the_Rainbow.png"
   },
   {
     "id": "waf2ew0pd",
     "name": "勘探鑽機",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Prospectors_Drill.png"
   },
   {
     "id": "iqxaqhyvj",
     "name": "沙中偉賢的對答",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Dialogues_of_the_Desert_Sages.png"
   },
   {
     "id": "h1j18fjiy",
     "name": "公義的酬報",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Rightful_Reward.png"
   },
   {
     "id": "l9xfypo6a",
     "name": "峽灣長歌",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Ballad_of_the_Fjords.png"
   },
   {
     "id": "j1uushdch",
     "name": "風信之鋒",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Missive_Windspear.png"
   },
   {
     "id": "wy1bnm14v",
     "name": "貫月矢",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Moonpiercer.png"
   },
   {
     "id": "6u5moa3wx",
     "name": "斷浪長鰭",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Wavebreakers_Fin.png"
   },
   {
     "id": "qf4qz8ppl",
     "name": "「漁獲」",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/The_Catch.png"
   },
   {
     "id": "phigzgvrs",
     "name": "喜多院十文字",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Kitain_Cross_Spear.png"
   },
   {
     "id": "fbdugpdzg",
     "name": "千岩長槍",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Lithic_Spear.png"
   },
   {
     "id": "3b7x549fs",
     "name": "龍脊長槍",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Dragonspine_Spear.png"
   },
   {
     "id": "3oy97cvro",
     "name": "宗室獵槍",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Royal_Spear.png"
   },
   {
     "id": "rxrxbnx8c",
     "name": "西風長槍",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Favonius_Lance.png"
   },
   {
     "id": "481hqjmql",
     "name": "決鬥之槍",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Deathmatch.png"
   },
   {
     "id": "qckt8h1mg",
     "name": "黑岩刺槍",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Blackcliff_Pole.png"
   },
   {
     "id": "3yexvh7vh",
     "name": "流月針",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Crescent_Pike.png"
   },
   {
     "id": "h1i3elnqb",
     "name": "試作星鐮",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Prototype_Starglitter.png"
   },
   {
     "id": "q06erllqu",
     "name": "匣裡滅辰",
     "type": "長柄武器",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Polearms/4-Star/Dragons_Bane.png"
   },
   {
     "id": "jbcvnn3cb",
     "name": "黑纓槍",
     "type": "長柄武器",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Polearms/3-Star/Black_Tassel.png"
   },
   {
     "id": "f93j3iv79",
     "name": "鉞矛",
     "type": "長柄武器",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Polearms/3-Star/Halberd.png"
   },
   {
     "id": "2px7knlvj",
     "name": "白纓槍",
     "type": "長柄武器",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Polearms/3-Star/White_Tassel.png"
   },
   {
     "id": "cdjejn2j4",
     "name": "鐵尖槍",
     "type": "長柄武器",
-    "rarity": "2星"
+    "rarity": "2星",
+    "icon": "Images/Weapons/Polearms/Iron_Point.png"
   },
   {
     "id": "qpomm3dhm",
     "name": "新手長槍",
     "type": "長柄武器",
-    "rarity": "1星"
+    "rarity": "1星",
+    "icon": "Images/Weapons/Polearms/Beginners_Protector.png"
   },
   {
     "id": "y8wey5xkf",
     "name": "銀晝",
     "type": "弓",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Bows/5-Star/Silverdawn.png"
   },
   {
     "id": "y3b7ffmuz",
     "name": "霜結的誓金枝",
     "type": "弓",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Bows/5-Star/Golden_Frostbound_Oath.png"
   },
   {
     "id": "gkh05z8um",
     "name": "黎明破曉之史",
     "type": "弓",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Bows/5-Star/The_Daybreak_Chronicles.png"
   },
   {
     "id": "31siy8giv",
     "name": "星鷲赤羽",
     "type": "弓",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Bows/5-Star/Astral_Vultures_Crimson_Plumage.png"
   },
   {
     "id": "5eklbe8r3",
     "name": "白雨心弦",
     "type": "弓",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Bows/5-Star/Silvershower_Heartstrings.png"
   },
   {
     "id": "acuydi95o",
     "name": "最初的大魔術",
     "type": "弓",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Bows/5-Star/The_First_Great_Magic.png"
   },
   {
     "id": "5d5pjh35p",
     "name": "獵人之徑",
     "type": "弓",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Bows/5-Star/Hunters_Path.png"
   },
   {
     "id": "58gc4gnih",
     "name": "若水",
     "type": "弓",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Bows/5-Star/Aqua_Simulacra.png"
   },
   {
     "id": "povoagq5l",
     "name": "冬極白星",
     "type": "弓",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Bows/5-Star/Polar_Star.png"
   },
   {
     "id": "7s5ca363p",
     "name": "飛雷之弦振",
     "type": "弓",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Bows/5-Star/Thundering_Pulse.png"
   },
   {
     "id": "9iy496o7o",
     "name": "終末嗟嘆之詩",
     "type": "弓",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Bows/5-Star/Elegy_for_the_End.png"
   },
   {
     "id": "0woel8a1r",
     "name": "阿莫斯之弓",
     "type": "弓",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Bows/5-Star/Amos_Bow.png"
   },
   {
     "id": "z9t9ov2s6",
     "name": "天空之翼",
     "type": "弓",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Bows/5-Star/Skyward_Harp.png"
   },
   {
     "id": "dbut5ic5q",
     "name": "柔風遊弦",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Breezeborne_Refrain.png"
   },
   {
     "id": "qgz62lzui",
     "name": "霜雪誓約",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Covenant_of_Frost_and_Snow.png"
   },
   {
     "id": "vraco80zd",
     "name": "懸黎千鈞",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Jade_Vista.png"
   },
   {
     "id": "ppc94feud",
     "name": "虹蛇的雨弦",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Rainbow_Serpents_Rain_Bow.png"
   },
   {
     "id": "vdsvoz0sq",
     "name": "羅網勾針",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Snare_Hook.png"
   },
   {
     "id": "tmq5v2ije",
     "name": "冷寂迸音",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Sequence_of_Solitude.png"
   },
   {
     "id": "d4srjy6f6",
     "name": "綴花之翎",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Flower_Wreathed_Feathers.png"
   },
   {
     "id": "yx01iaa62",
     "name": "碎鏈",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Chain_Breaker.png"
   },
   {
     "id": "neozt0rvt",
     "name": "測距規",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Range_Gauge.png"
   },
   {
     "id": "c8ttgb5vq",
     "name": "築雲",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Cloudforged.png"
   },
   {
     "id": "s8r6v5941",
     "name": "靜謐之曲",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Song_of_Stillness.png"
   },
   {
     "id": "xnaqffkt1",
     "name": "烈陽之嗣",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Scion_of_the_Blazing_Sun.png"
   },
   {
     "id": "ofvk1bw7j",
     "name": "䴉穿之喙",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Ibis_Piercer.png"
   },
   {
     "id": "rwnfpxwjy",
     "name": "竭澤",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/End_of_the_Line.png"
   },
   {
     "id": "wf15ios4y",
     "name": "王下近侍",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Kings_Squire.png"
   },
   {
     "id": "8fbqf4ip8",
     "name": "落霞",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Fading_Twilight.png"
   },
   {
     "id": "2hnut3bhf",
     "name": "曚雲之月",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Mouuns_Moon.png"
   },
   {
     "id": "57lcra6su",
     "name": "掠食者",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Predator.png"
   },
   {
     "id": "rffwc43gc",
     "name": "破魔之弓",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Hamayumi.png"
   },
   {
     "id": "pl17ar6vb",
     "name": "幽夜華爾滋",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Mitternachts_Waltz.png"
   },
   {
     "id": "cepb1u6te",
     "name": "風花之頌",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Windblume_Ode.png"
   },
   {
     "id": "dblp9jlfe",
     "name": "暗巷獵手",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Alley_Hunter.png"
   },
   {
     "id": "ksiaszdcw",
     "name": "蒼翠獵弓",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/The_Viridescent_Hunt.png"
   },
   {
     "id": "uvz6uquh7",
     "name": "黑岩戰弓",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Blackcliff_Warbow.png"
   },
   {
     "id": "gctbirwar",
     "name": "鋼輪弓",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Compound_Bow.png"
   },
   {
     "id": "xak6ja0zk",
     "name": "試作澹月",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Prototype_Crescent.png"
   },
   {
     "id": "1euth9dks",
     "name": "弓藏",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Rust.png"
   },
   {
     "id": "jfucbahyb",
     "name": "宗室長弓",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Royal_Bow.png"
   },
   {
     "id": "q48ry8djd",
     "name": "祭禮弓",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Sacrificial_Bow.png"
   },
   {
     "id": "w1yo4ckil",
     "name": "絕弦",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/The_Stringless.png"
   },
   {
     "id": "senza9nns",
     "name": "西風獵弓",
     "type": "弓",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Bows/4-Star/Favonius_Warbow.png"
   },
   {
     "id": "ehmskydv9",
     "name": "信使",
     "type": "弓",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Bows/3-Star/Messenger.png"
   },
   {
     "id": "7cop5o6sk",
     "name": "彈弓",
     "type": "弓",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Bows/3-Star/Slingshot.png"
   },
   {
     "id": "b571jci4n",
     "name": "反曲弓",
     "type": "弓",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Bows/3-Star/Recurve_Bow.png"
   },
   {
     "id": "waw9677zo",
     "name": "神射手之誓",
     "type": "弓",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Bows/3-Star/Sharpshooters_Oath.png"
   },
   {
     "id": "yln6vn7dr",
     "name": "鴉羽弓",
     "type": "弓",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Bows/3-Star/Raven_Bow.png"
   },
   {
     "id": "n8zkyq22b",
     "name": "歷練的獵弓",
     "type": "弓",
-    "rarity": "2星"
+    "rarity": "2星",
+    "icon": "Images/Weapons/Bows/Seasoned_Hunters_Bow.png"
   },
   {
     "id": "oqxehpl7y",
     "name": "獵弓",
     "type": "弓",
-    "rarity": "1星"
+    "rarity": "1星",
+    "icon": "Images/Weapons/Bows/Hunters_Bow.png"
   },
   {
     "id": "x83qjw80o",
     "name": "春潮",
     "type": "雙手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Claymores/5-Star/Torrents_of_Spring.png"
   },
   {
     "id": "9a8es1fw6",
     "name": "超越之匙",
     "type": "雙手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Claymores/5-Star/A_Teaspoon_of_Transcendence.png"
   },
   {
     "id": "4nfowlp2c",
     "name": "狼的武功歌",
     "type": "雙手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Claymores/5-Star/Gest_of_the_Mighty_Wolf.png"
   },
   {
     "id": "201z25his",
     "name": "焚曜千陽",
     "type": "雙手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Claymores/5-Star/A_Thousand_Blazing_Suns.png"
   },
   {
     "id": "0wkq6xyjk",
     "name": "山王長牙",
     "type": "雙手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Claymores/5-Star/Fang_of_the_Mountain_King.png"
   },
   {
     "id": "4iercsoba",
     "name": "裁斷",
     "type": "雙手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Claymores/5-Star/Verdict.png"
   },
   {
     "id": "kbnu5cf8r",
     "name": "葦海信標",
     "type": "雙手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Claymores/5-Star/Beacon_of_the_Reed_Sea.png"
   },
   {
     "id": "gaa5ky049",
     "name": "赤角石潰杵",
     "type": "雙手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Claymores/5-Star/Redhorn_Stonethresher.png"
   },
   {
     "id": "u92b7gq58",
     "name": "松籟響起之時",
     "type": "雙手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Claymores/5-Star/Song_of_Broken_Pines.png"
   },
   {
     "id": "g1zkvkoxh",
     "name": "無工之劍",
     "type": "雙手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Claymores/5-Star/The_Unforged.png"
   },
   {
     "id": "gdlt020ai",
     "name": "狼的末路",
     "type": "雙手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Claymores/5-Star/Wolfs_Gravestone.png"
   },
   {
     "id": "3r8y3ov0h",
     "name": "天空之傲",
     "type": "雙手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Claymores/5-Star/Skyward_Pride.png"
+  },
+  {
+    "id": "8kbnjtqpm",
+    "name": "炎烈獅牙",
+    "type": "雙手劍",
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Blazing_Lionfang.png"
   },
   {
     "id": "ymzzc4rvv",
     "name": "救贖之斬",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Blade_of_Atonement.png"
   },
   {
     "id": "0nbeww4or",
     "name": "金律鑄影",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Forged_by_the_Golden_Melody.png"
   },
   {
     "id": "r965vcv2q",
     "name": "萬能鑰匙",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Master_Key.png"
   },
   {
     "id": "ncsn8y95u",
     "name": "拾慧鑄熔",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Flame_Forged_Insight.png"
   },
   {
     "id": "wzx0tjfwa",
     "name": "碩果鉤",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Fruitful_Hook.png"
   },
   {
     "id": "48rd9mgdm",
     "name": "撼地者",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Earth_Shaker.png"
   },
   {
     "id": "vpdfhsy30",
     "name": "便攜動力鋸",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Portable_Power_Saw.png"
   },
   {
     "id": "o6s0ddmew",
     "name": "「究極霸王超級魔劍」",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Ultimate_Overlords_Mega_Magic_Sword.png"
   },
   {
     "id": "dna9jvndp",
     "name": "浪影闊劍",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Tidal_Shadow.png"
   },
   {
     "id": "bcumm7j9i",
     "name": "聊聊棒",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Talking_Stick.png"
   },
   {
     "id": "5jslktunc",
     "name": "飾鐵之花",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Mailed_Flower.png"
   },
   {
     "id": "6truboh2e",
     "name": "瑪海菈的水色",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Makhaira_Aquamarine.png"
   },
   {
     "id": "wu565c4a6",
     "name": "森林王器",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Forest_Regalia.png"
   },
   {
     "id": "qvx3u8qnx",
     "name": "惡王丸",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Akuoumaru.png"
   },
   {
     "id": "gs6wxqals",
     "name": "銜珠海皇",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Luxurious_Sea_Lord.png"
   },
   {
     "id": "4kywo6kou",
     "name": "桂木斬長正",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Katsuragikiri_Nagamasa.png"
   },
   {
     "id": "x1imlkmir",
     "name": "千岩古劍",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Lithic_Blade.png"
   },
   {
     "id": "t1b1kas6q",
     "name": "雪葬的星銀",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Snow_Tombed_Starsilver.png"
   },
   {
     "id": "r2pczkx8g",
     "name": "螭骨劍",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Serpent_Spine.png"
   },
   {
     "id": "ax5o7tji1",
     "name": "黑岩斬刀",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Blackcliff_Slasher.png"
   },
   {
     "id": "fdp4895ui",
     "name": "白影劍",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Whiteblind.png"
   },
   {
     "id": "mjw1glprr",
     "name": "試作古華",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Prototype_Archaic.png"
   },
   {
     "id": "gqo8ow393",
     "name": "雨裁",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Rainslasher.png"
   },
   {
     "id": "uwuxwiix1",
     "name": "宗室大劍",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Royal_Greatsword.png"
   },
   {
     "id": "v5n3zp47i",
     "name": "祭禮大劍",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Sacrificial_Greatsword.png"
   },
   {
     "id": "4y1uabx7u",
     "name": "鐘劍",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/The_Bell.png"
   },
   {
     "id": "2c1h4mt3m",
     "name": "西風大劍",
     "type": "雙手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Claymores/4-Star/Favonius_Greatsword.png"
   },
   {
     "id": "nmdhjmqmy",
     "name": "飛天大御劍",
     "type": "雙手劍",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Claymores/3-Star/Skyrider_Greatsword.png"
   },
   {
     "id": "1yl8oezlo",
     "name": "以理服人",
     "type": "雙手劍",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Claymores/3-Star/Debate_Club.png"
   },
   {
     "id": "tabe1lfmp",
     "name": "白鐵大劍",
     "type": "雙手劍",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Claymores/3-Star/White_Iron_Greatsword.png"
   },
   {
     "id": "1r3io8s5y",
     "name": "沐浴龍血的劍",
     "type": "雙手劍",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Claymores/3-Star/Bloodtainted_Greatsword.png"
   },
   {
     "id": "rncgenk3x",
     "name": "鐵影闊劍",
     "type": "雙手劍",
-    "rarity": "3星"
+    "rarity": "3星",
+    "icon": "Images/Weapons/Claymores/3-Star/Ferrous_Shadow.png"
   },
   {
     "id": "xechgyfwe",
     "name": "傭兵重劍",
     "type": "雙手劍",
-    "rarity": "2星"
+    "rarity": "2星",
+    "icon": "Images/Weapons/Claymores/Waster_Greatsword.png"
   },
   {
     "id": "h33mz2nga",
     "name": "訓練大劍",
     "type": "雙手劍",
-    "rarity": "1星"
+    "rarity": "1星",
+    "icon": "Images/Weapons/Claymores/Old_Mercs_Pal.png"
   },
   {
     "id": "6gb5swamk",
     "name": "蝶變",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Beyond_the_Chrysalis.png"
   },
   {
     "id": "7oba39fqc",
     "name": "星鋒劍",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Exaiphanes_Blade.png"
   },
   {
     "id": "1lypq7bft",
     "name": "白湖冬羽",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Whitelake_Frostfeather.png"
   },
   {
     "id": "rzxwx9kvq",
     "name": "朏魄含光",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Lightbearing_Moonshard.png"
   },
   {
     "id": "jguozqqo3",
     "name": "黑蝕",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Athame_Artis.png"
   },
   {
     "id": "bqxc38zxg",
     "name": "蒼耀",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Azurelight.png"
   },
   {
     "id": "8mxe64ef1",
     "name": "岩峰巡歌",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Peak_Patrol_Song.png"
   },
   {
     "id": "4gkf9lrgc",
     "name": "赦罪",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Absolution.png"
   },
   {
     "id": "vksroxvbs",
     "name": "有樂御簾切",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Uraku_Misugiri.png"
   },
   {
     "id": "wclq5i69a",
     "name": "靜水流湧之輝",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Splendor_of_Tranquil_Waters.png"
   },
   {
     "id": "d8xv0wtjy",
     "name": "裁葉萃光",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Light_of_Foliar_Incision.png"
   },
   {
     "id": "4b72km34n",
     "name": "聖顯之鑰",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Key_of_Khaj_Nisut.png"
   },
   {
     "id": "zfb9kcvxj",
     "name": "波亂月白經津",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Haran_Geppaku_Futsu.png"
   },
   {
     "id": "tmde4ysx4",
     "name": "霧切之回光",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Mistsplitter_Reforged.png"
   },
   {
     "id": "jp3pe9bw3",
     "name": "蒼古自由之誓",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Freedom_Sworn.png"
   },
   {
     "id": "qz4s4t7ug",
     "name": "磐岩結綠",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Primordial_Jade_Cutter.png"
   },
   {
     "id": "1lv8f34vr",
     "name": "斫峰之刃",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Summit_Shaper.png"
   },
   {
     "id": "7kyqsg2k6",
     "name": "天空之刃",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Skyward_Blade.png"
   },
   {
     "id": "0nzxhuvb3",
     "name": "風鷹劍",
     "type": "單手劍",
-    "rarity": "5星"
+    "rarity": "5星",
+    "icon": "Images/Weapons/Swords/5-Star/Aquila_Favonia.png"
   },
   {
     "id": "zwrw81q1f",
     "name": "銀虹",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Silver_Light.png"
   },
   {
     "id": "415y5yjp0",
     "name": "新枝",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/New_Bough.png"
   },
   {
     "id": "564zh5hcx",
     "name": "引火之源",
     "type": "單手劍",
     "rarity": "4星",
-    "image": "Images/Weapons/Swords/4-Star/Emberwell.png"
+    "icon": "Images/Weapons/Swords/4-Star/Emberwell.png"
   },
   {
     "id": "kg1068bem",
     "name": "熔獵異端之刃",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Heretics_Molten_Blade.png"
   },
   {
     "id": "d51u2m2xt",
     "name": "織月者的曙色",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Moonweavers_Dawn.png"
   },
   {
     "id": "rc6o0l6t4",
     "name": "謐音吹哨",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Serenitys_Call.png"
   },
   {
     "id": "blmts92m7",
     "name": "厄水之禍",
     "type": "單手劍",
     "rarity": "4星",
-    "image": "Images/Weapons/Swords/4-Star/Calamity_of_Eshu.png"
+    "icon": "Images/Weapons/Swords/4-Star/Calamity_of_Eshu.png"
   },
   {
     "id": "le6hxp8e2",
     "name": "彌堅骨",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Sturdy_Bone.png"
   },
   {
     "id": "2qzgjgz1o",
     "name": "息燧之笛",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Flute_of_Ezpitzal.png"
   },
   {
     "id": "ujahsiwcp",
     "name": "水仙十字之劍",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Sword_of_Narzissenkreuz.png"
   },
   {
     "id": "ypxgy4c8o",
     "name": "船塢長劍",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/The_Dockhands_Assistant.png"
   },
   {
     "id": "wjj4pr7vx",
     "name": "灰河渡手",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Fleuve_Cendre_Ferryman.png"
   },
   {
     "id": "fxyho24yj",
     "name": "海淵終曲",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Finale_of_the_Deep.png"
   },
   {
     "id": "2z9ob0u4u",
     "name": "狼牙",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Wolf_Fang.png"
   },
   {
     "id": "kd7ik8rex",
     "name": "東花坊時雨",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Toukabou_Shigure.png"
   },
   {
     "id": "53d3onvuv",
     "name": "西福斯的月光",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Xiphos_Moonlight.png"
   },
   {
     "id": "0v9edxr5h",
     "name": "原木刀",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Sapwood_Blade.png"
   },
   {
     "id": "aoq1ue81h",
     "name": "籠釣瓶一心",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Kagotsurube_Isshin.png"
   },
   {
     "id": "jq6dy7ekd",
     "name": "辰砂之紡錘",
     "type": "單手劍",
     "rarity": "4星",
-    "image": "Images/Weapons/Swords/4-Star/Cinnabar_Spindle.png"
+    "icon": "Images/Weapons/Swords/4-Star/Cinnabar_Spindle.png"
   },
   {
     "id": "dvm0ipq3z",
     "name": "天目影打刀",
     "type": "單手劍",
     "rarity": "4星",
-    "image": "Images/Weapons/Swords/4-Star/Amenoma_Kageuchi.png"
+    "icon": "Images/Weapons/Swords/4-Star/Amenoma_Kageuchi.png"
   },
   {
     "id": "29tsk7nz8",
     "name": "暗巷閃光",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/The_Alley_Flash.png"
   },
   {
     "id": "e2v91unjz",
     "name": "腐殖之劍",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Festering_Desire.png"
   },
   {
     "id": "e64cij6p2",
     "name": "降臨之劍",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Sword_of_Descension.png"
   },
   {
     "id": "gxbfomjou",
     "name": "黑劍",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/The_Black_Sword.png"
   },
   {
     "id": "qf7g9vcoa",
     "name": "黑岩長劍",
     "type": "單手劍",
     "rarity": "4星",
-    "image": "Images/Weapons/Swords/4-Star/Blackcliff_Longsword.png"
+    "icon": "Images/Weapons/Swords/4-Star/Blackcliff_Longsword.png"
   },
   {
     "id": "jhsoa3io7",
     "name": "鐵蜂劍",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Iron_Sting.png"
   },
   {
     "id": "wv58f1bto",
     "name": "試作斬岩",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Prototype_Rancour.png"
   },
   {
     "id": "orj7r1rz3",
     "name": "匣裡龍吟",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Lions_Roar.png"
   },
   {
     "id": "5xn5l2pmo",
     "name": "宗室長劍",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Royal_Longsword.png"
   },
   {
     "id": "4qpanxtka",
     "name": "祭禮劍",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Sacrificial_Sword.png"
   },
   {
     "id": "t98tbrmp9",
     "name": "笛劍",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/The_Flute.png"
   },
   {
     "id": "l1la8imxq",
     "name": "西風劍",
     "type": "單手劍",
-    "rarity": "4星"
+    "rarity": "4星",
+    "icon": "Images/Weapons/Swords/4-Star/Favonius_Sword.png"
   },
   {
     "id": "zk1qu97zr",
     "name": "飛天御劍",
     "type": "單手劍",
     "rarity": "3星",
-    "image": "Images/Weapons/Swords/3-Star/Skyrider_Sword.png"
+    "icon": "Images/Weapons/Swords/3-Star/Skyrider_Sword.png"
   },
   {
     "id": "654ros33j",
     "name": "吃虎魚刀",
     "type": "單手劍",
     "rarity": "3星",
-    "image": "Images/Weapons/Swords/3-Star/Fillet_Blade.png"
+    "icon": "Images/Weapons/Swords/3-Star/Fillet_Blade.png"
   },
   {
     "id": "xv8hq67s6",
     "name": "暗鐵劍",
     "type": "單手劍",
     "rarity": "3星",
-    "image": "Images/Weapons/Swords/3-Star/Dark_Iron_Sword.png"
+    "icon": "Images/Weapons/Swords/3-Star/Dark_Iron_Sword.png"
   },
   {
     "id": "nvhxukjeb",
     "name": "旅行劍",
     "type": "單手劍",
     "rarity": "3星",
-    "image": "Images/Weapons/Swords/3-Star/Travelers_Handy_Sword.png"
+    "icon": "Images/Weapons/Swords/3-Star/Travelers_Handy_Sword.png"
   },
   {
     "id": "9tsxgy62p",
     "name": "黎明神劍",
     "type": "單手劍",
     "rarity": "3星",
-    "image": "Images/Weapons/Swords/3-Star/Harbinger_of_Dawn.png"
+    "icon": "Images/Weapons/Swords/3-Star/Harbinger_of_Dawn.png"
   },
   {
     "id": "5oy9hjg9d",
     "name": "冷刃",
     "type": "單手劍",
     "rarity": "3星",
-    "image": "Images/Weapons/Swords/3-Star/Cool_Steel.png"
+    "icon": "Images/Weapons/Swords/3-Star/Cool_Steel.png"
   },
   {
     "id": "z0oxrdeju",
     "name": "銀劍",
     "type": "單手劍",
     "rarity": "2星",
-    "image": "Images/Weapons/Swords/Silver_Sword.png"
+    "icon": "Images/Weapons/Swords/Silver_Sword.png"
   },
   {
     "id": "oxl99a8db",
     "name": "無鋒劍",
     "type": "單手劍",
     "rarity": "1星",
-    "image": "Images/Weapons/Swords/Dull_Blade.png"
+    "icon": "Images/Weapons/Swords/Dull_Blade.png"
   }
 ]
