@@ -7,9 +7,49 @@
     "type": "弓",
     "element": "冰",
     "rarity": "5星",
-    "weaponIds": [],
-    "four": [],
-    "pairPool": [],
+    "weaponIds": [
+      "y8wey5xkf",
+      "y3b7ffmuz",
+      "gkh05z8um",
+      "31siy8giv",
+      "acuydi95o",
+      "5d5pjh35p",
+      "58gc4gnih",
+      "povoagq5l",
+      "7s5ca363p",
+      "0woel8a1r",
+      "z9t9ov2s6",
+      "dbut5ic5q",
+      "vraco80zd",
+      "wf15ios4y"
+    ],
+    "four": [
+      "artifact-jqaasb3kg",
+      "artifact-tu6rvbqmq"
+    ],
+    "pairPool": [
+      "artifact-r9979k2fa",
+      "artifact-jqaasb3kg",
+      "artifact-yego4ptcy",
+      "artifact-m1pzy1msk",
+      "artifact-tu6rvbqmq",
+      "artifact-e6tdsojuo",
+      "artifact-34qd6deki",
+      "artifact-u3hairo0u",
+      "artifact-n6pgdwjhy",
+      "artifact-pr53eth1r",
+      "artifact-5aqjg48iu",
+      "artifact-r0q1sgu1g",
+      "artifact-t1e0ut23p",
+      "artifact-68susxhhk",
+      "artifact-29ar3l557",
+      "artifact-5ud3q9zfo",
+      "artifact-p126mx371",
+      "artifact-i84067row",
+      "artifact-yvlq4iri7",
+      "artifact-soptpwc6w",
+      "artifact-272s7wca5"
+    ],
     "main": [
       [
         "數值生命值"
@@ -18,24 +58,159 @@
         "數值攻擊力"
       ],
       [
-        "生命值百分比"
+        "攻擊力百分比",
+        "元素精通"
       ],
       [
-        "生命值百分比"
+        "攻擊力百分比",
+        "元素精通"
       ],
       [
-        "生命值百分比"
+        "暴擊率",
+        "暴擊傷害"
       ]
     ],
-    "subs": [],
+    "subs": [
+      "攻擊力百分比",
+      "元素精通",
+      "元素充能效率",
+      "暴擊率",
+      "暴擊傷害"
+    ],
     "days": null,
     "schemes": [
       {
-        "id": "default",
-        "name": "預設方案",
-        "weaponIds": [],
-        "four": [],
-        "pairPool": [],
+        "id": "custom-9bthpvg3d",
+        "name": "站場主C",
+        "weaponIds": [
+          "y8wey5xkf",
+          "y3b7ffmuz",
+          "gkh05z8um",
+          "31siy8giv",
+          "acuydi95o",
+          "5d5pjh35p",
+          "58gc4gnih",
+          "povoagq5l",
+          "7s5ca363p",
+          "0woel8a1r",
+          "z9t9ov2s6",
+          "dbut5ic5q",
+          "vraco80zd",
+          "wf15ios4y"
+        ],
+        "four": [
+          "artifact-jqaasb3kg",
+          "artifact-tu6rvbqmq"
+        ],
+        "pairPool": [
+          "artifact-r9979k2fa",
+          "artifact-jqaasb3kg",
+          "artifact-yego4ptcy",
+          "artifact-m1pzy1msk",
+          "artifact-tu6rvbqmq",
+          "artifact-e6tdsojuo",
+          "artifact-34qd6deki",
+          "artifact-u3hairo0u",
+          "artifact-n6pgdwjhy",
+          "artifact-pr53eth1r",
+          "artifact-5aqjg48iu",
+          "artifact-r0q1sgu1g",
+          "artifact-t1e0ut23p",
+          "artifact-68susxhhk",
+          "artifact-29ar3l557",
+          "artifact-5ud3q9zfo",
+          "artifact-p126mx371",
+          "artifact-i84067row",
+          "artifact-yvlq4iri7",
+          "artifact-soptpwc6w",
+          "artifact-272s7wca5"
+        ],
+        "weaponIdsPriority": [
+          {
+            "id": "y8wey5xkf",
+            "tier": 1,
+            "order": 0
+          },
+          {
+            "id": "vraco80zd",
+            "tier": 2,
+            "order": 1
+          },
+          {
+            "id": "acuydi95o",
+            "tier": 3,
+            "order": 2
+          },
+          {
+            "id": "dbut5ic5q",
+            "tier": 3,
+            "order": 3
+          },
+          {
+            "id": "povoagq5l",
+            "tier": 3,
+            "order": 4
+          },
+          {
+            "id": "7s5ca363p",
+            "tier": 3,
+            "order": 5
+          },
+          {
+            "id": "z9t9ov2s6",
+            "tier": 3,
+            "order": 6
+          },
+          {
+            "id": "58gc4gnih",
+            "tier": 4,
+            "order": 7
+          },
+          {
+            "id": "y3b7ffmuz",
+            "tier": 4,
+            "order": 8
+          },
+          {
+            "id": "31siy8giv",
+            "tier": 4,
+            "order": 9
+          },
+          {
+            "id": "gkh05z8um",
+            "tier": 5,
+            "order": 10
+          },
+          {
+            "id": "0woel8a1r",
+            "tier": 5,
+            "order": 11
+          },
+          {
+            "id": "5d5pjh35p",
+            "tier": 5,
+            "order": 12
+          },
+          {
+            "id": "wf15ios4y",
+            "tier": 5,
+            "order": 13
+          }
+        ],
+        "fourPriority": [
+          {
+            "id": "影中沉凝的幻滅",
+            "tier": 1,
+            "order": 0
+          },
+          {
+            "id": "肇史之遺",
+            "tier": 2,
+            "order": 1
+          }
+        ],
+        "weaponIdsTierCount": 5,
+        "fourTierCount": 3,
         "main": [
           [
             "數值生命值"
@@ -44,22 +219,325 @@
             "數值攻擊力"
           ],
           [
-            "生命值百分比"
+            "攻擊力百分比",
+            "元素精通"
           ],
           [
-            "生命值百分比"
+            "攻擊力百分比",
+            "元素精通"
           ],
           [
-            "生命值百分比"
+            "暴擊率",
+            "暴擊傷害"
           ]
         ],
-        "subs": [],
-        "days": null,
-        "weaponIdsPriority": [],
-        "fourPriority": [],
-        "pairPoolPriority": []
+        "subs": [
+          "攻擊力百分比",
+          "元素精通",
+          "元素充能效率",
+          "暴擊率",
+          "暴擊傷害"
+        ],
+        "days": null
+      },
+      {
+        "id": "default",
+        "name": "後台副C",
+        "weaponIds": [
+          "y8wey5xkf",
+          "y3b7ffmuz",
+          "gkh05z8um",
+          "31siy8giv",
+          "acuydi95o",
+          "5d5pjh35p",
+          "58gc4gnih",
+          "povoagq5l",
+          "7s5ca363p",
+          "9iy496o7o",
+          "0woel8a1r",
+          "z9t9ov2s6",
+          "dbut5ic5q",
+          "vraco80zd",
+          "ppc94feud",
+          "c8ttgb5vq",
+          "wf15ios4y",
+          "cepb1u6te",
+          "uvz6uquh7"
+        ],
+        "four": [
+          "artifact-jqaasb3kg",
+          "artifact-yego4ptcy",
+          "artifact-tu6rvbqmq",
+          "artifact-xv9sxakaa",
+          "artifact-q01o4v71v"
+        ],
+        "pairPool": [
+          "artifact-r9979k2fa",
+          "artifact-jqaasb3kg",
+          "artifact-yego4ptcy",
+          "artifact-m1pzy1msk",
+          "artifact-tu6rvbqmq",
+          "artifact-e6tdsojuo",
+          "artifact-34qd6deki",
+          "artifact-u3hairo0u",
+          "artifact-n6pgdwjhy",
+          "artifact-pr53eth1r",
+          "artifact-5aqjg48iu",
+          "artifact-r0q1sgu1g",
+          "artifact-t1e0ut23p",
+          "artifact-68susxhhk",
+          "artifact-29ar3l557",
+          "artifact-5ud3q9zfo",
+          "artifact-p126mx371",
+          "artifact-i84067row",
+          "artifact-yvlq4iri7",
+          "artifact-soptpwc6w",
+          "artifact-272s7wca5"
+        ],
+        "weaponIdsPriority": [
+          {
+            "id": "dbut5ic5q",
+            "tier": 1,
+            "order": 0
+          },
+          {
+            "id": "9iy496o7o",
+            "tier": 1,
+            "order": 1
+          },
+          {
+            "id": "y8wey5xkf",
+            "tier": 2,
+            "order": 2
+          },
+          {
+            "id": "acuydi95o",
+            "tier": 2,
+            "order": 3
+          },
+          {
+            "id": "vraco80zd",
+            "tier": 2,
+            "order": 4
+          },
+          {
+            "id": "7s5ca363p",
+            "tier": 3,
+            "order": 5
+          },
+          {
+            "id": "z9t9ov2s6",
+            "tier": 3,
+            "order": 6
+          },
+          {
+            "id": "povoagq5l",
+            "tier": 3,
+            "order": 7
+          },
+          {
+            "id": "5d5pjh35p",
+            "tier": 3,
+            "order": 8
+          },
+          {
+            "id": "58gc4gnih",
+            "tier": 3,
+            "order": 9
+          },
+          {
+            "id": "y3b7ffmuz",
+            "tier": 3,
+            "order": 10
+          },
+          {
+            "id": "31siy8giv",
+            "tier": 3,
+            "order": 11
+          },
+          {
+            "id": "gkh05z8um",
+            "tier": 3,
+            "order": 12
+          },
+          {
+            "id": "0woel8a1r",
+            "tier": 4,
+            "order": 13
+          },
+          {
+            "id": "ppc94feud",
+            "tier": 4,
+            "order": 14
+          },
+          {
+            "id": "cepb1u6te",
+            "tier": 4,
+            "order": 15
+          },
+          {
+            "id": "uvz6uquh7",
+            "tier": 4,
+            "order": 16
+          },
+          {
+            "id": "wf15ios4y",
+            "tier": 4,
+            "order": 17
+          },
+          {
+            "id": "c8ttgb5vq",
+            "tier": 4,
+            "order": 18
+          }
+        ],
+        "fourPriority": [
+          {
+            "id": "爐火融煉之心",
+            "tier": 1,
+            "order": 0
+          },
+          {
+            "id": "影中沉凝的幻滅",
+            "tier": 2,
+            "order": 1
+          },
+          {
+            "id": "肇史之遺",
+            "tier": 2,
+            "order": 2
+          },
+          {
+            "id": "千岩牢固",
+            "tier": 3,
+            "order": 3
+          },
+          {
+            "id": "昔日宗室之儀",
+            "tier": 3,
+            "order": 4
+          }
+        ],
+        "weaponIdsTierCount": 4,
+        "fourTierCount": 3,
+        "main": [
+          [
+            "數值生命值"
+          ],
+          [
+            "數值攻擊力"
+          ],
+          [
+            "攻擊力百分比",
+            "元素精通"
+          ],
+          [
+            "攻擊力百分比",
+            "元素精通"
+          ],
+          [
+            "暴擊率",
+            "暴擊傷害"
+          ]
+        ],
+        "subs": [
+          "攻擊力百分比",
+          "元素精通",
+          "元素充能效率",
+          "暴擊率",
+          "暴擊傷害"
+        ],
+        "days": null
       }
-    ]
+    ],
+    "weaponIdsPriority": [
+      {
+        "id": "y8wey5xkf",
+        "tier": 1,
+        "order": 0
+      },
+      {
+        "id": "vraco80zd",
+        "tier": 2,
+        "order": 1
+      },
+      {
+        "id": "acuydi95o",
+        "tier": 3,
+        "order": 2
+      },
+      {
+        "id": "dbut5ic5q",
+        "tier": 3,
+        "order": 3
+      },
+      {
+        "id": "povoagq5l",
+        "tier": 3,
+        "order": 4
+      },
+      {
+        "id": "7s5ca363p",
+        "tier": 3,
+        "order": 5
+      },
+      {
+        "id": "z9t9ov2s6",
+        "tier": 3,
+        "order": 6
+      },
+      {
+        "id": "58gc4gnih",
+        "tier": 4,
+        "order": 7
+      },
+      {
+        "id": "y3b7ffmuz",
+        "tier": 4,
+        "order": 8
+      },
+      {
+        "id": "31siy8giv",
+        "tier": 4,
+        "order": 9
+      },
+      {
+        "id": "gkh05z8um",
+        "tier": 5,
+        "order": 10
+      },
+      {
+        "id": "0woel8a1r",
+        "tier": 5,
+        "order": 11
+      },
+      {
+        "id": "5d5pjh35p",
+        "tier": 5,
+        "order": 12
+      },
+      {
+        "id": "wf15ios4y",
+        "tier": 5,
+        "order": 13
+      }
+    ],
+    "fourPriority": [
+      {
+        "id": "影中沉凝的幻滅",
+        "tier": 1,
+        "order": 0
+      },
+      {
+        "id": "肇史之遺",
+        "tier": 2,
+        "order": 1
+      }
+    ],
+    "pairPoolPriority": [],
+    "weaponIdsTierCount": 5,
+    "fourTierCount": 3,
+    "pairPoolTierCount": 3
   },
   {
     "id": "thy14noyr",
@@ -119,7 +597,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -181,7 +662,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -243,7 +727,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -305,7 +792,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -367,7 +857,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -429,7 +922,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -491,7 +987,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -553,7 +1052,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -615,7 +1117,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -677,7 +1182,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -739,7 +1247,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -801,7 +1312,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -863,7 +1377,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -925,7 +1442,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -987,7 +1507,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1049,7 +1572,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1111,7 +1637,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1173,7 +1702,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1235,7 +1767,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1297,7 +1832,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1359,7 +1897,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1421,7 +1962,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1483,7 +2027,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1545,7 +2092,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1607,7 +2157,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1669,7 +2222,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1731,7 +2287,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1793,7 +2352,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1855,7 +2417,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1917,7 +2482,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -1979,7 +2547,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2041,7 +2612,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2103,7 +2677,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2165,7 +2742,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2227,7 +2807,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2289,7 +2872,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2351,7 +2937,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2413,7 +3002,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2475,7 +3067,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2537,7 +3132,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2599,7 +3197,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2661,7 +3262,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2723,7 +3327,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2785,7 +3392,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2847,7 +3457,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2909,7 +3522,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -2971,7 +3587,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3033,7 +3652,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3095,7 +3717,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3157,7 +3782,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3219,7 +3847,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3281,7 +3912,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3343,7 +3977,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3405,7 +4042,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3467,7 +4107,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3529,7 +4172,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3591,7 +4237,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3653,7 +4302,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3715,7 +4367,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3777,7 +4432,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3839,7 +4497,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3901,7 +4562,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -3963,7 +4627,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4025,7 +4692,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4087,7 +4757,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4149,7 +4822,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4211,7 +4887,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4273,7 +4952,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4335,7 +5017,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4397,7 +5082,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4459,7 +5147,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4521,7 +5212,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4583,7 +5277,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4645,7 +5342,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4707,7 +5407,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4769,7 +5472,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4831,7 +5537,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4893,7 +5602,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -4955,7 +5667,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5017,7 +5732,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5079,7 +5797,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5141,7 +5862,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5203,7 +5927,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5265,7 +5992,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5327,7 +6057,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5389,7 +6122,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5451,7 +6187,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5513,7 +6252,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5575,7 +6317,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5637,7 +6382,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5699,7 +6447,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5761,7 +6512,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5823,7 +6577,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5885,7 +6642,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -5947,7 +6707,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6009,7 +6772,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6071,7 +6837,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6133,7 +6902,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6195,7 +6967,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6257,7 +7032,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6319,7 +7097,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6381,7 +7162,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6443,7 +7227,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6505,7 +7292,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6567,7 +7357,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6629,7 +7422,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6691,7 +7487,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6753,7 +7552,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6815,7 +7617,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6877,7 +7682,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -6939,7 +7747,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7001,7 +7812,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7063,7 +7877,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7125,7 +7942,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7187,7 +8007,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7249,7 +8072,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7311,7 +8137,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7373,7 +8202,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7435,7 +8267,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7497,7 +8332,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7559,7 +8397,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7621,7 +8462,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7683,7 +8527,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7745,7 +8592,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7807,7 +8657,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7869,7 +8722,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7931,7 +8787,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -7993,7 +8852,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -8055,7 +8917,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   },
@@ -8117,7 +8982,10 @@
         "days": null,
         "weaponIdsPriority": [],
         "fourPriority": [],
-        "pairPoolPriority": []
+        "pairPoolPriority": [],
+        "weaponIdsTierCount": 3,
+        "fourTierCount": 3,
+        "pairPoolTierCount": 3
       }
     ]
   }
